@@ -1,0 +1,2 @@
+2026-12-24.1
+Ruby no longer saves over a script you changed in the meantime.
