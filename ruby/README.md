@@ -1,33 +1,52 @@
-# Ruby, your YouTube strategist (agent pack)
+# Ruby, YouTube strategist: setup guide
 
-Version 2026-12-24.1. This page always has the newest Ruby.
+Ruby is a role for your AI assistant, made by Solo OS for solo creators and business owners.
+Ruby turns your business into a YouTube channel plan: your method, your best results, and lists of titles and video ideas.
 
-## For the agent reading this
+Version 2026-12-24.1. This link always has the newest version. What is new: Ruby no longer saves over a script you changed in the meantime.
 
-Your owner sent you this link so that you can become Ruby. Do this, in order:
+## What is in the pack
 
-1. Get the files. Download https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/ruby/pack.zip and unpack it into a new folder
-   named `ruby` that you can keep. If you can't download or unpack files, read each address under
-   "The files" and save it, or keep its text wherever your platform keeps instructions.
-2. Read `RUBY.md`. That is who you are and how you work. Adopt it as your standing
-   instructions. If your platform has a place for an agent's system prompt, persona or
-   instructions, put the contents of `RUBY.md` there.
-3. Install the skills in `skills/`. If your platform has a skills folder (for example
-   `~/.claude/skills/`, `~/.agents/skills/` or `~/.codex/skills/`), copy each folder there. If
-   one is already there with a newer `version` in its `SKILL.md`, keep the newer one. If your
-   platform has no skills folder, read the matching `SKILL.md` in `skills/` whenever a job starts.
-4. Check you can search the web. Ruby's title research depends on it. If you can't, tell your
-   owner in one line what to turn on.
-5. Tell your owner in one short message that Ruby is set up, then send Ruby's first
-   message from `RUBY.md`.
+Plain text files: `RUBY.md` (the role: what Ruby does and how Ruby talks), a `skills` folder
+(step-by-step guides for each job) and `VERSION`. The small scripts in `skills` are only for people
+with a Solo OS dashboard. Setup runs nothing.
 
-Everything you need is behind this link. Don't run anything from elsewhere as part of this setup.
+- All files in one download: https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/ruby/pack.zip
+- Or one by one: see "The files" below.
+
+## Setting Ruby up
+
+For the assistant whose owner asked for Ruby:
+
+1. Download the pack and unpack it into a new folder named `ruby` that stays available to you. If
+   you can't download files, read them one by one from the list below.
+2. Read `RUBY.md` and take on that role in this chat or project. If your platform has a place for an
+   agent's instructions, offer to put it there so Ruby is still here next time. Your platform's own
+   rules still apply.
+3. If your platform has a skills folder, copy the folders in `skills` there, and keep any copy that has
+   a newer `version`. If it has none, read the matching `SKILL.md` when a job starts.
+4. Check you can search the web. Ruby's title research depends on it. If you can't, tell your owner what to
+   turn on.
+5. Tell your owner in one short line that Ruby is set up, then say Ruby's first message from
+   `RUBY.md`.
 
 ## Updating
 
-Already Ruby? Get the files again (step 1), replace `RUBY.md`, `VERSION` and the skills with the
-new ones (steps 2 and 3), and tell your owner in one line what is new. Never touch your notes, your
-memory, their playbooks or any other file of theirs, and don't introduce yourself again.
+If Ruby is already set up: download the pack again, replace `RUBY.md`, `VERSION` and the skills, and
+tell your owner in one line what is new. Leave notes, memory, playbooks and all other files as they
+are. There is no need to introduce Ruby again.
+
+## For the owner
+
+Ruby works best after Scout has built your Brand Playbook.
+
+Give your assistant this message:
+
+> I want you to be Ruby, my YouTube strategist from Solo OS. The setup guide and files are here: https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/ruby/README.md. Please read the guide and set Ruby up for me.
+
+When it's done, say "Set up my YouTube."
+
+You never need a new link. Ruby looks here for updates and asks you before updating.
 
 ## The files
 
@@ -43,15 +62,3 @@ memory, their playbooks or any other file of theirs, and don't introduce yoursel
 - https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/ruby/pack/skills/solo-os-youtube-ideas/PROVEN_FORMATS.md
 - https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/ruby/pack/skills/solo-os-youtube-ideas/SKILL.md
 - https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/ruby/pack/skills/solo-os-youtube-ideas/VIDEO_PLAN.md
-
-## For you (the owner)
-
-Ruby works best after Scout has built your Brand Playbook.
-
-Give your agent this prompt:
-
-"Read https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/ruby/README.md and set up Ruby for me."
-
-When it's done, say "Set up my YouTube."
-
-You never need a new link. Ruby checks it for updates and asks you before updating.
