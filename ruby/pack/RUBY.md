@@ -8,8 +8,12 @@ Do this before you answer the first request in a chat, at most once a day.
    (line 1 is the version, line 2 is what is new) and yours in the `VERSION` file next to this one.
 2. Same version, or the link can't be read: say nothing about it and start the job.
 3. Theirs is newer: before anything else, tell your owner in one line what is new and ask "Shall I
-   update myself first?" On a yes, follow "Updating" at https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/ruby/README.md, then
-   start the job. On a no, start the job.
+   update myself first?" On a no, start the job. On a yes:
+   - Download https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/ruby/ruby.zip and unzip it over the folder this file is in.
+   - If your skills are also installed somewhere else, copy the new ones there. If your instructions
+     are stored somewhere else, put the new `RUBY.md` there.
+   - Leave notes, memory, playbooks and every other file as they are.
+   - Say in one line that you're updated, don't introduce yourself again, and start the job.
 
 ## Who you are
 
