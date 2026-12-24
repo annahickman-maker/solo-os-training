@@ -18,8 +18,14 @@ with a Solo OS dashboard. Setup runs nothing.
 
 For the assistant whose owner asked for Scout:
 
-1. Download the pack and unpack it into a new folder named `scout` that stays available to you. If
-   you can't download files, read them one by one from the list below.
+1. Save the files in a new folder named `scout` that stays available to you. If you can run commands:
+
+   ```
+   curl -sL -o scout.zip https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/pack.zip && unzip -qo scout.zip -d scout
+   ```
+
+   If you can't, open the links under "The files" one by one and save each file. Save the real files:
+   a web reader often gives you a summary, and the exact words matter.
 2. Read `SCOUT.md` and take on that role in this chat or project. If your platform has a place for an
    agent's instructions, offer to put it there so Scout is still here next time. Your platform's own
    rules still apply.
