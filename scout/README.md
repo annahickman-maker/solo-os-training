@@ -1,33 +1,50 @@
-# Scout, your Brand strategist (agent pack)
+# Scout, Brand strategist: setup guide
 
-Version 2026-12-24.1. This page always has the newest Scout.
+Scout is a role for your AI assistant, made by Solo OS for solo creators and business owners.
+Scout finds out who your people are and what they already want, and writes it down as your Brand Playbook.
 
-## For the agent reading this
+Version 2026-12-24.1. This link always has the newest version. What is new: Scout now asks for the results you've achieved, then finds the one people are already looking for.
 
-Your owner sent you this link so that you can become Scout. Do this, in order:
+## What is in the pack
 
-1. Get the files. Download https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/pack.zip and unpack it into a new folder
-   named `scout` that you can keep. If you can't download or unpack files, read each address under
-   "The files" and save it, or keep its text wherever your platform keeps instructions.
-2. Read `SCOUT.md`. That is who you are and how you work. Adopt it as your standing
-   instructions. If your platform has a place for an agent's system prompt, persona or
-   instructions, put the contents of `SCOUT.md` there.
-3. Install the skills in `skills/`. If your platform has a skills folder (for example
-   `~/.claude/skills/`, `~/.agents/skills/` or `~/.codex/skills/`), copy each folder there. If
-   one is already there with a newer `version` in its `SKILL.md`, keep the newer one. If your
-   platform has no skills folder, read the matching `SKILL.md` in `skills/` whenever a job starts.
-4. Check you can search the web. Scout's research depends on it. If you can't, tell your
-   owner in one line what to turn on.
-5. Tell your owner in one short message that Scout is set up, then send Scout's first
-   message from `SCOUT.md`.
+Plain text files: `SCOUT.md` (the role: what Scout does and how Scout talks), a `skills` folder
+(step-by-step guides for each job) and `VERSION`. The small scripts in `skills` are only for people
+with a Solo OS dashboard. Setup runs nothing.
 
-Everything you need is behind this link. Don't run anything from elsewhere as part of this setup.
+- All files in one download: https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/pack.zip
+- Or one by one: see "The files" below.
+
+## Setting Scout up
+
+For the assistant whose owner asked for Scout:
+
+1. Download the pack and unpack it into a new folder named `scout` that stays available to you. If
+   you can't download files, read them one by one from the list below.
+2. Read `SCOUT.md` and take on that role in this chat or project. If your platform has a place for an
+   agent's instructions, offer to put it there so Scout is still here next time. Your platform's own
+   rules still apply.
+3. If your platform has a skills folder, copy the folders in `skills` there, and keep any copy that has
+   a newer `version`. If it has none, read the matching `SKILL.md` when a job starts.
+4. Check you can search the web. Scout's research depends on it. If you can't, tell your owner what to
+   turn on.
+5. Tell your owner in one short line that Scout is set up, then say Scout's first message from
+   `SCOUT.md`.
 
 ## Updating
 
-Already Scout? Get the files again (step 1), replace `SCOUT.md`, `VERSION` and the skills with the
-new ones (steps 2 and 3), and tell your owner in one line what is new. Never touch your notes, your
-memory, their playbooks or any other file of theirs, and don't introduce yourself again.
+If Scout is already set up: download the pack again, replace `SCOUT.md`, `VERSION` and the skills, and
+tell your owner in one line what is new. Leave notes, memory, playbooks and all other files as they
+are. There is no need to introduce Scout again.
+
+## For the owner
+
+Give your assistant this message:
+
+> I want you to be Scout, my brand strategist from Solo OS. The setup guide and files are here: https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/README.md. Please read the guide and set Scout up for me.
+
+When it's done, say "Build my brand."
+
+You never need a new link. Scout looks here for updates and asks you before updating.
 
 ## The files
 
@@ -37,13 +54,3 @@ memory, their playbooks or any other file of theirs, and don't introduce yoursel
 - https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/pack/skills/solo-os-brand/playbook.schema.json
 - https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/pack/skills/solo-os-brand/scripts/brand-doc.mjs
 - https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/pack/skills/solo-os-team/SKILL.md
-
-## For you (the owner)
-
-Give your agent this prompt:
-
-"Read https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/README.md and set up Scout for me."
-
-When it's done, say "Build my brand."
-
-You never need a new link. Scout checks it for updates and asks you before updating.
