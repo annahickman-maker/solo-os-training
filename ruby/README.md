@@ -18,8 +18,14 @@ with a Solo OS dashboard. Setup runs nothing.
 
 For the assistant whose owner asked for Ruby:
 
-1. Download the pack and unpack it into a new folder named `ruby` that stays available to you. If
-   you can't download files, read them one by one from the list below.
+1. Save the files in a new folder named `ruby` that stays available to you. If you can run commands:
+
+   ```
+   curl -sL -o ruby.zip https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/ruby/pack.zip && unzip -qo ruby.zip -d ruby
+   ```
+
+   If you can't, open the links under "The files" one by one and save each file. Save the real files:
+   a web reader often gives you a summary, and the exact words matter.
 2. Read `RUBY.md` and take on that role in this chat or project. If your platform has a place for an
    agent's instructions, offer to put it there so Ruby is still here next time. Your platform's own
    rules still apply.
