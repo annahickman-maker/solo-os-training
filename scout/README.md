@@ -11,22 +11,15 @@ Plain text files: `SCOUT.md` (the role: what Scout does and how Scout talks), a 
 (step-by-step guides for each job) and `VERSION`. The small scripts in `skills` are only for people
 with a Solo OS dashboard. Setup runs nothing.
 
-- All files in one download: https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/pack.zip
-- Or one by one: see "The files" below.
+Everything in one file: https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/scout.zip
 
 ## Setting Scout up
 
 For the assistant whose owner asked for Scout:
 
-1. Save the files in a new folder named `scout` that stays available to you. If you can run commands:
-
-   ```
-   curl -sL -o scout.zip https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/pack.zip && unzip -qo scout.zip -d scout
-   ```
-
-   If you can't, save each file under "The files" one by one. Every address there starts with
-   https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/pack/ (for example https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/pack/SCOUT.md). Save the real files:
-   a web reader often gives you a summary, and the exact words matter.
+1. Reading this on the web? Download https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/scout.zip and unzip it into a new
+   folder named `scout` that stays available to you. Work from the real files: a web reader often
+   gives you a summary. If you can't download files, read them one by one from "The files" below.
 2. Read `SCOUT.md` and take on that role in this chat or project. If your platform has a place for an
    agent's instructions, offer to put it there so Scout is still here next time. Your platform's own
    rules still apply.
@@ -39,19 +32,18 @@ For the assistant whose owner asked for Scout:
 
 ## Updating
 
-If Scout is already set up: download the pack again, replace `SCOUT.md`, `VERSION` and the skills, and
-tell your owner in one line what is new. Leave notes, memory, playbooks and all other files as they
-are. There is no need to introduce Scout again.
+Scout checks for a newer version by itself and asks first. How that works is at the top of
+`SCOUT.md`.
 
 ## For the owner
 
 Give your assistant this message:
 
-> I want you to be Scout, my brand strategist from Solo OS. Please follow the setup guide at this link, save the files, and set Scout up for me: https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/README.md
+> I want you to be Scout, my brand strategist from Solo OS. Please download this file, unzip it into a folder called scout, then follow the README.md inside to set Scout up for me: https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/scout.zip
 
 When it's done, say "Build my brand."
 
-You never need a new link. Scout looks here for updates and asks you before updating.
+You never need a new link. This one always has the newest Scout.
 
 ## The files
 
