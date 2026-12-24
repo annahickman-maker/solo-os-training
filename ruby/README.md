@@ -48,7 +48,7 @@ Ruby works best after Scout has built your Brand Playbook.
 
 Give your assistant this message:
 
-> I want you to be Ruby, my YouTube strategist from Solo OS. Please read the setup guide at this link and set Ruby up for me: https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/ruby/README.md
+> I want you to be Ruby, my YouTube strategist from Solo OS. Please follow the setup guide at this link, save the files, and set Ruby up for me: https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/ruby/README.md
 
 When it's done, say "Set up my YouTube."
 
