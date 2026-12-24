@@ -24,7 +24,8 @@ For the assistant whose owner asked for Scout:
    curl -sL -o scout.zip https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/pack.zip && unzip -qo scout.zip -d scout
    ```
 
-   If you can't, open the links under "The files" one by one and save each file. Save the real files:
+   If you can't, save each file under "The files" one by one. Every address there starts with
+   https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/pack/ (for example https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/pack/SCOUT.md). Save the real files:
    a web reader often gives you a summary, and the exact words matter.
 2. Read `SCOUT.md` and take on that role in this chat or project. If your platform has a place for an
    agent's instructions, offer to put it there so Scout is still here next time. Your platform's own
