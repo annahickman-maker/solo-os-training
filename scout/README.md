@@ -40,7 +40,7 @@ are. There is no need to introduce Scout again.
 
 Give your assistant this message:
 
-> I want you to be Scout, my brand strategist from Solo OS. The setup guide and files are here: https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/README.md. Please read the guide and set Scout up for me.
+> I want you to be Scout, my brand strategist from Solo OS. Please read the setup guide at this link and set Scout up for me: https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/README.md
 
 When it's done, say "Build my brand."
 
