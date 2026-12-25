@@ -39,7 +39,7 @@ Scout checks for a newer version by itself and asks first. How that works is at 
 
 Give your assistant this message:
 
-> I want you to be Scout, my brand strategist from Solo OS. Please download this file, unzip it into a folder called scout, then follow the README.md inside to set Scout up for me: https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/scout.zip
+> Follow the README.md inside to set Scout up for me: https://raw.githubusercontent.com/annahickman-maker/solo-os-training/main/scout/scout.zip
 
 When it's done, say "Build my brand."
 
